@@ -1,16 +1,37 @@
-## Hi there 👋
+# Olá, eu sou o Maximus Ponciano! 
 
-<!--
-**MaximusPonciano/MaximusPonciano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### QA Automation Engineer & Developer
 
-Here are some ideas to get you started:
+Seja bem-vindo ao meu perfil do GitHub! Sou estudante de **Análise e Desenvolvimento de Sistemas** e atuo na área de **Qualidade de Software (QA)**, com foco em automação de testes e desenvolvimento de aplicações robustas. Adoro o desafio de encontrar bugs, otimizar processos e garantir que o software entregue tenha a melhor experiência e segurança possíveis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tecnologias e Ferramentas
+
+### Quality Assurance & Automation
+*   **Frameworks:** Cypress, WebdriverIO, Appium
+*   **Testes:** Funcionais, Regressão, API (Postman/Insomnia), Mobile e Web
+*   **Gestão de Bugs:** Jira, Scrum/Agile
+
+### Desenvolvimento & Backend
+*   **Linguagens:** JavaScript (Node.js), Python
+*   **Bancos de Dados:** SQL (PostgreSQL, MySQL, SQLite)
+
+### DevOps & Infraestrutura
+*   **Containers:** Docker, Docker Compose
+
+---
+
+## 🚀 Principais Projetos
+*   **Automação de E-commerce:** Repositórios focados na validação automatizada de fluxos críticos de ponta a ponta (carrinho, entrega e regras de negócio).
+
+---
+
+## Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MaximusPonciano&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaximusPonciano&layout=compact&langs_count=7&theme=tokyonight"/>
+</div>
+
+---
